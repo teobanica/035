@@ -1,0 +1,28 @@
+{
+  "title": "Quantum isometry groups and ramifications",
+  "description": "<p>We discuss the quantum isometry groups, in 4 directions: group duals, finite graphs, infinite graphs, and noncompact spaces of Lie type. For the dual of a discrete group &Gamma;, we use the counting of the walks on the Cayley graph in order to show that the quantum isometry group G<sup>+</sup>(&Gamma;&#770;) follows the block structure of this graph, as in the finite graph case: the bridges produce a quantum group H<sub>nm</sub><sup>+</sup>, having partial isometries as coordinates, and the free factors having no cut vertices produce free wreath products. This applies to the plain groups, and gives the laws of the main characters. For the infinite graphs X, we show that the quantum partial automorphisms commuting with the adjacency matrix form the one-point compactification of the quantum group G<sup>+</sup>(X) of Rollier and Vaes. On the Lie side, we show that the universal real linear quantum group acting affinely on the free real space R<sup>N</sup><sub>+</sub>, by preserving the distance, is a free Euclidean quantum group E<sub>N</sub><sup>+</sup>.</p><p>This record contains the paper, and the Python programs used for checking the walk counting results.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "C. Fable"
+    }
+  ],
+  "keywords": [
+    "quantum isometry group",
+    "quantum automorphism group",
+    "group dual",
+    "Cayley graph",
+    "free wreath product",
+    "plain group",
+    "Kesten measure",
+    "locally compact quantum group",
+    "quantum partial permutation",
+    "free Euclidean quantum group"
+  ]
+}
